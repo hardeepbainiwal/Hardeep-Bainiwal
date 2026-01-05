@@ -133,24 +133,6 @@
 
 ---
 
-<!-- ===================== STATS ===================== -->
-
-<h3 align="center">📊 GitHub Stats</h3>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hardeepbainiwal&show_icons=true&theme=midnight-purple" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hardeepbainiwal&layout=compact&theme=midnight-purple" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hardeepbainiwal&theme=midnight-purple" />
-</p>
-
----
-
 <!-- ===================== CONNECT ===================== -->
 
 <h3 align="center">🌐 Connect</h3>
