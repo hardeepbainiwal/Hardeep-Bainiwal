@@ -10,8 +10,8 @@
 
 <p align="center">
   <img
-    src="https://images.pexels.com/photos/6193649/pexels-photo-6193649.jpeg?auto=compress&cs=tinysrgb&w=1200"
-    alt="Top view of open laptop, notebook and coffee"
+    src="https://mcdn.wallpapersafari.com/medium/87/17/mahw6B.png"
+    alt="Programmer Wallpaper"
     width="80%"
   />
 </p>
@@ -123,14 +123,30 @@
 
 ---
 
-<!-- ===================== GITHUB HEATMAP ===================== -->
-
-
+<!-- ===================== JOURNEY ===================== -->
 
 <p align="center">
   <img
     src="https://svg-banners.vercel.app/api?type=origin&text1=✈️%20On%20a%20Long%20Coding%20Journey&width=800&height=120"
   />
+</p>
+
+---
+
+<!-- ===================== STATS ===================== -->
+
+<h3 align="center">📊 GitHub Stats</h3>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=hardeepbainiwal&show_icons=true&theme=midnight-purple" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hardeepbainiwal&layout=compact&theme=midnight-purple" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=hardeepbainiwal&theme=midnight-purple" />
 </p>
 
 ---
