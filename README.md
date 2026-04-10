@@ -3,7 +3,9 @@
 </p>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Ubuntu&color=58a6ff&size=30&center=true&lines=Hello+Everyone+👋;Welcome+to+My+Profile+💻;Let's+Build+Something+Great+🚀;" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Ubuntu&color=58a6ff&size=30&center=true&lines=Hello+Everyone+👋;
+    Welcome+to+My+Profile+💻; 
+    Let's+Build+Something+Great+🚀;" />
 </h1>
 
 <h1 align="center">Hi 👋, I'm Hardeep Bainiwal</h1>
