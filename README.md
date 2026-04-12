@@ -60,9 +60,9 @@
 ---
 
 ### 🔹 Codeforces
-[![Codeforces](https://img.shields.io/badge/Codeforces-hardeepbainiwal-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/hardeepbainiwal)
+[![Codeforces](https://img.shields.io/badge/Codeforces-hardeepbainiwal_-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/hardeepbainiwal_)
 
-![Codeforces Stats](https://cf.leed.at?id=hardeepbainiwal)
+![Codeforces Stats](https://cf.leed.at?id=hardeepbainiwal_)
 
 ---
 
