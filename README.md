@@ -51,28 +51,24 @@
 ---
 ## 📊 Competitive Programming Stats
 
-<!-- Row 1 -->
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
-  <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%"
-       onerror="this.src='https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge';"/>
+  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" alt="LeetCode Stats" />
+  <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%" 
+       onerror="this.src='https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge';" alt="GFG Stats" />
 </div>
 
 <br/>
 
-<!-- Row 2 -->
 <div align="center">
-  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
+  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" alt="Codeforces Stats" />
   
-  <!-- FIXED CODECHEF (NO BREAK) -->
   <a href="https://www.codechef.com/users/hardeep008">
-    <img src="https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef" width="45%" />
+    <img src="https://codechef-readme-stats.onrender.com/hardeep008?v=1" width="45%" alt="CodeChef Stats" />
   </a>
 </div>
 
 <br/>
 
-<!-- Row 3 -->
 <div align="center">
   <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
