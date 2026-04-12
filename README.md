@@ -70,10 +70,7 @@
   </table>
 
   <br/>
-
-  <img src="https://img.shields.io/badge/Solved-300%2B%20Problems-blueviolet?style=for-the-badge&logo=hackerrank" />
-  <img src="https://img.shields.io/badge/Score-12000%2B-orange?style=for-the-badge&logo=codeforces" />
-  <img src="https://img.shields.io/badge/Active-100%2B%20Days-brightgreen?style=for-the-badge&logo=leetcode" />
+  
 </div>
 ---
 ## 📈 Contribution Graph
