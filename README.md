@@ -49,31 +49,44 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-## 📊 Competitive Programming Stats
+## 📊 Coding Profiles & Stats
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" alt="LeetCode Stats" />
-  <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%" 
-       onerror="this.src='https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge';" alt="GFG Stats" />
-</div>
 
-<br/>
+  <table border="0">
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://leetcode.com/hardeepbainiwal">
+          <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="100%" alt="LeetCode" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://www.geeksforgeeks.org/user/hardeepbainiwal/">
+          <img src="https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" width="100%" height="100px" style="object-fit: contain;" alt="GFG" />
+        </a>
+      </td>
+    </tr>
+    
+    <tr>
+      <td width="50%" align="center">
+        <a href="https://codeforces.com/profile/hardeepbainiwal_">
+          <img src="https://codeforces-readme-stats.vercel.app/api/card?username=hardeepbainiwal_&theme=github_dark" width="100%" alt="Codeforces" />
+        </a>
+      </td>
+      <td width="50%" align="center">
+        <a href="https://www.codechef.com/users/hardeep008">
+          <img src="https://img.shields.io/badge/CodeChef-hardeep008-5B4638?style=for-the-badge&logo=codechef&logoColor=white" width="100%" height="100px" style="object-fit: contain;" alt="CodeChef" />
+        </a>
+      </td>
+    </tr>
+  </table>
 
-<div align="center">
-  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" alt="Codeforces Stats" />
-  
-  <a href="https://www.codechef.com/users/hardeep008">
-    <img src="https://codechef-api.vercel.app/hardeep008?theme=dark" width="45%" alt="CodeChef Stats" 
-         onerror="this.src='https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef';" />
-  </a>
-</div>
+  <br/>
 
-<br/>
+  <img src="https://img.shields.io/badge/Solved-300%2B%20Problems-blueviolet?style=for-the-badge&logo=hackerrank" />
+  <img src="https://img.shields.io/badge/Score-12000%2B-orange?style=for-the-badge&logo=codeforces" />
+  <img src="https://img.shields.io/badge/Active-100%2B%20Days-brightgreen?style=for-the-badge&logo=leetcode" />
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
 </div>
 ---
 ## 📈 Contribution Graph
