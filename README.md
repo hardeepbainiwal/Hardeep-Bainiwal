@@ -76,10 +76,13 @@
 ---
 
 ### 🔹 CodeStudio (Coding Ninjas)
+
 [![CodeStudio](https://img.shields.io/badge/CodeStudio-hardeepbainiwal-purple?style=for-the-badge&logo=codingninjas)](https://www.codingninjas.com/codestudio/profile/hardeepbainiwal)
 
-<!-- Try this -->
-![CodeStudio Stats](https://codestudio-stats.vercel.app/api?username=hardeepbainiwal)
+![Problems Solved](https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge)
+![Coding Score](https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge)
+![Badges Earned](https://img.shields.io/badge/Badges-10%2B-yellow?style=for-the-badge)
+![Streak](https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge)
 
 ---
 ## 📈 Contribution Graph
