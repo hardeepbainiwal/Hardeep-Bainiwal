@@ -49,31 +49,30 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
 ## 📊 Competitive Programming Stats
 
-<!-- Row 1 -->
+<!-- Row 1: LeetCode + GFG -->
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="48%" />
-  <img src="https://geeks-for-geeks-stats-card.vercel.app/?username=hardeepbainiwal" width="48%" />
+  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
+  <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%" />
 </div>
 
 <br/>
 
-<!-- Row 2 -->
+<!-- Row 2: Codeforces + CodeChef -->
 <div align="center">
-  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="48%" />
-  <img src="https://codechef-readme-stats.vercel.app/api?username=YOUR_CODECHEF_USERNAME&theme=dark" width="48%" />
+  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
+  <img src="https://codechef-readme-stats.vercel.app/api?username=YOUR_CODECHEF_USERNAME&theme=dark" width="45%" />
 </div>
 
 <br/>
 
-<!-- Row 3 -->
+<!-- Row 3: CodeStudio -->
 <div align="center">
-  <img src="https://img.shields.io/badge/CodeStudio-Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
 </div>
-
 ---
 ## 📈 Contribution Graph
 
