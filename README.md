@@ -63,7 +63,8 @@
   <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" alt="Codeforces Stats" />
   
   <a href="https://www.codechef.com/users/hardeep008">
-    <img src="https://codechef-readme-stats.onrender.com/hardeep008?v=1" width="45%" alt="CodeChef Stats" />
+    <img src="https://codechef-api.vercel.app/hardeep008?theme=dark" width="45%" alt="CodeChef Stats" 
+         onerror="this.src='https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef';" />
   </a>
 </div>
 
