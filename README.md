@@ -49,25 +49,34 @@
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
 ---
-
 ## 📊 Competitive Programming Stats
 
+<!-- Row 1 -->
 <div align="center">
+  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
+  <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%"
+       onerror="this.src='https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge';"/>
+</div>
 
-<img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
-<img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
+<br/>
 
-<br/><br/>
+<!-- Row 2 -->
+<div align="center">
+  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
+  
+  <!-- FIXED CODECHEF (NO BREAK) -->
+  <a href="https://www.codechef.com/users/hardeep008">
+    <img src="https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef" width="45%" />
+  </a>
+</div>
 
-<img src="https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge" width="45%" />
-<img src="https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef" width="45%" />
+<br/>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
-
+<!-- Row 3 -->
+<div align="center">
+  <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
 </div>
 ---
 ## 📈 Contribution Graph
