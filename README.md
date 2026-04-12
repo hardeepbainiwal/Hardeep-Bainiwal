@@ -62,7 +62,7 @@
 <!-- Row 2: Codeforces + CodeChef -->
 <div align="center">
   <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
-  <img src="https://codechef-readme-stats.vercel.app/api?username=YOUR_CODECHEF_USERNAME&theme=dark" width="45%" />
+  <img src="https://codechef-readme-stats.vercel.app/api?username=hardeep008&theme=dark&hide_border=true" width="45%" />
 </div>
 
 <br/>
@@ -72,6 +72,7 @@
   <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
+</div>
 </div>
 ---
 ## 📈 Contribution Graph
