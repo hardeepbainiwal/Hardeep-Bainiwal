@@ -66,7 +66,26 @@
 
 ---
 
+
 ### 🔸 GeeksforGeeks
+[![GFG](https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-green?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/user/hardeepbainiwal/)
+
+<!-- Try this (works sometimes) -->
+![GFG Stats](https://gfgstatscard.vercel.app/hardeepbainiwal)
+
+<!-- Fallback if above breaks -->
+<img src="https://img.shields.io/badge/GFG-Problems%20Solved-500%2B-brightgreen?style=for-the-badge">
+
+---
+
+### 🔹 CodeStudio (Coding Ninjas)
+[![CodeStudio](https://img.shields.io/badge/CodeStudio-hardeepbainiwal-purple?style=for-the-badge&logo=codingninjas)](https://www.codingninjas.com/codestudio/profile/hardeepbainiwal)
+
+<!-- Try this -->
+![CodeStudio Stats](https://codestudio-stats.vercel.app/api?username=hardeepbainiwal)
+
+<!-- Fallback -->
+<img src="https://img.shields.io/badge/CodeStudio-Problems%20Solved-300%2B-blueviolet?style=for-the-badge">### 🔸 GeeksforGeeks
 [![GFG](https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-green?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/user/hardeepbainiwal/)
 
 ---
