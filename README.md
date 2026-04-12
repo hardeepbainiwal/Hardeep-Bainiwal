@@ -48,10 +48,9 @@
 ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
----
 ## 📊 Competitive Programming Stats
 
-<!-- Row 1: LeetCode + GFG -->
+<!-- Row 1 -->
 <div align="center">
   <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
   <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%" />
@@ -59,20 +58,19 @@
 
 <br/>
 
-<!-- Row 2: Codeforces + CodeChef -->
+<!-- Row 2 -->
 <div align="center">
   <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
-  <img src="https://codechef-readme-stats.vercel.app/api?username=hardeep008&theme=dark&hide_border=true" width="45%" />
+  <img src="https://codechef-api.vercel.app/hardeep008" width="45%" />
 </div>
 
 <br/>
 
-<!-- Row 3: CodeStudio -->
+<!-- Row 3 -->
 <div align="center">
   <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
-</div>
 </div>
 ---
 ## 📈 Contribution Graph
