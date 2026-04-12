@@ -76,7 +76,7 @@
 ---
 ## 📈 Contribution Graph
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=priyuu29&theme=react-dark&hide_border=true" alt="Contribution Graph" /> <!-- graph -->
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=hardeepbainiwal&theme=react-dark&hide_border=true" alt="Contribution Graph" /> <!-- graph -->
 
 <!-- Coloured Line -->
 <h3 align="center">
