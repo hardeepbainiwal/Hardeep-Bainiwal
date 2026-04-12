@@ -52,30 +52,22 @@
 
 ## 📊 Competitive Programming Stats
 
-<!-- Row 1: LeetCode + GFG -->
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
-  <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="45%" 
-       onerror="this.src='https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge';"/>
-</div>
 
-<br/>
+<img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="45%" />
+<img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
 
-<!-- Row 2: Codeforces + CodeChef -->
-<div align="center">
-  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="45%" />
-  <img src="https://codechef-api.vercel.app/hardeep008" width="45%" 
-       onerror="this.src='https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef';"/>
-</div>
+<br/><br/>
 
-<br/>
+<img src="https://img.shields.io/badge/GFG-251%20Problems-brightgreen?style=for-the-badge" width="45%" />
+<img src="https://img.shields.io/badge/CodeChef-hardeep008-brown?style=for-the-badge&logo=codechef" width="45%" />
 
-<!-- Row 3: CodeStudio -->
-<div align="center">
-  <img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
-</div>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge" />
+
 </div>
 ---
 ## 📈 Contribution Graph
