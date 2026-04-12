@@ -62,7 +62,8 @@
       </td>
       <td width="50%" align="center">
         <a href="https://www.geeksforgeeks.org/user/hardeepbainiwal/">
-          <img src="https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" width="100%" height="100px" style="object-fit: contain;" alt="GFG" />
+          <img src="https://gfgstatscard.vercel.app/hardeepbainiwal" width="100%" 
+               onerror="this.src='https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-298D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white';" alt="GFG" />
         </a>
       </td>
     </tr>
@@ -75,7 +76,9 @@
       </td>
       <td width="50%" align="center">
         <a href="https://www.codechef.com/users/hardeep008">
-          <img src="https://img.shields.io/badge/CodeChef-hardeep008-5B4638?style=for-the-badge&logo=codechef&logoColor=white" width="100%" height="100px" style="object-fit: contain;" alt="CodeChef" />
+          <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=CodeChef&query=currentRating&url=https%3A%2F%2Fcodechef-api.vercel.app%2Fhardeep008&color=brown&logo=codechef&logoColor=white" width="100%" alt="CodeChef Rating" />
+          <br/>
+          <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&label=Stars&query=stars&url=https%3A%2F%2Fcodechef-api.vercel.app%2Fhardeep008&color=orange" width="100%" alt="CodeChef Stars" />
         </a>
       </td>
     </tr>
