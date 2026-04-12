@@ -52,37 +52,27 @@
 
 ## 📊 Competitive Programming Stats
 
-### 🔸 LeetCode
-[![LeetCode](https://img.shields.io/badge/LeetCode-hardeepbainiwal-orange?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/hardeepbainiwal/)
+<!-- Row 1 -->
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/hardeepbainiwal?theme=dark&font=baloo" width="48%" />
+  <img src="https://geeks-for-geeks-stats-card.vercel.app/?username=hardeepbainiwal" width="48%" />
+</div>
 
-![LeetCode Stats](https://leetcard.jacoblin.cool/hardeepbainiwal?theme=light&font=baloo)
+<br/>
 
----
+<!-- Row 2 -->
+<div align="center">
+  <img src="https://cf.leed.at?id=hardeepbainiwal_" width="48%" />
+  <img src="https://codechef-readme-stats.vercel.app/api?username=YOUR_CODECHEF_USERNAME&theme=dark" width="48%" />
+</div>
 
-### 🔹 Codeforces
-[![Codeforces](https://img.shields.io/badge/Codeforces-hardeepbainiwal_-blue?style=for-the-badge&logo=codeforces)](https://codeforces.com/profile/hardeepbainiwal_)
+<br/>
 
-![Codeforces Stats](https://cf.leed.at?id=hardeepbainiwal_)
-
----
-
-
-### 🔸 GeeksforGeeks
-[![GFG](https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-green?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/user/hardeepbainiwal/)
-
-<!-- Try this (works sometimes) -->
-![GFG Stats](https://gfgstatscard.vercel.app/hardeepbainiwal)
-
----
-
-### 🔹 CodeStudio (Coding Ninjas)
-
-[![CodeStudio](https://img.shields.io/badge/CodeStudio-hardeepbainiwal-purple?style=for-the-badge&logo=codingninjas)](https://www.codingninjas.com/codestudio/profile/hardeepbainiwal)
-
-![Problems Solved](https://img.shields.io/badge/Problems%20Solved-300%2B-blueviolet?style=for-the-badge)
-![Coding Score](https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge)
-![Badges Earned](https://img.shields.io/badge/Badges-10%2B-yellow?style=for-the-badge)
-![Streak](https://img.shields.io/badge/Active%20Days-100%2B-brightgreen?style=for-the-badge)
+<!-- Row 3 -->
+<div align="center">
+  <img src="https://img.shields.io/badge/CodeStudio-Problems%20Solved-300%2B-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Coding%20Score-12000%2B-orange?style=for-the-badge" />
+</div>
 
 ---
 ## 📈 Contribution Graph
