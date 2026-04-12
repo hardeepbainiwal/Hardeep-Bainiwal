@@ -69,14 +69,10 @@
 ### 🔸 GeeksforGeeks
 [![GFG](https://img.shields.io/badge/GeeksforGeeks-hardeepbainiwal-green?style=for-the-badge&logo=geeksforgeeks)](https://www.geeksforgeeks.org/user/hardeepbainiwal/)
 
-![GFG Stats](https://geeks-for-geeks-stats-card.vercel.app/?username=hardeepbainiwal)
-
 ---
 
 ### 🔹 CodeStudio (Coding Ninjas)
 [![CodeStudio](https://img.shields.io/badge/CodeStudio-hardeepbainiwal-purple?style=for-the-badge&logo=codingninjas)](https://www.codingninjas.com/codestudio/profile/hardeepbainiwal)
-
-![CodeStudio Stats](https://codestudio-stats.vercel.app/api?username=hardeepbainiwal)
 
 ## 📈 GitHub Stats
 
